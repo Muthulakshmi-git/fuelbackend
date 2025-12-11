@@ -1,0 +1,12 @@
+{
+  "fuelPrices": {
+    "petrol": 120,
+    "diesel": 105
+  },
+  "stationInfo": {
+    "name": "My Fuel Station",
+    "location": "City",
+    "openHours": "6 AM - 10 PM"
+  },
+  "messages": []
+}
